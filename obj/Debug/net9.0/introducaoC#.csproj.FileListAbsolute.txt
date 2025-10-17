@@ -1,0 +1,14 @@
+C:\Users\47014999869\Desktop\introducaoC#\bin\Debug\net9.0\introducaoC#.exe
+C:\Users\47014999869\Desktop\introducaoC#\bin\Debug\net9.0\introducaoC#.deps.json
+C:\Users\47014999869\Desktop\introducaoC#\bin\Debug\net9.0\introducaoC#.runtimeconfig.json
+C:\Users\47014999869\Desktop\introducaoC#\bin\Debug\net9.0\introducaoC#.dll
+C:\Users\47014999869\Desktop\introducaoC#\bin\Debug\net9.0\introducaoC#.pdb
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\introducaoC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\introducaoC#.AssemblyInfoInputs.cache
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\introducaoC#.AssemblyInfo.cs
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\introducaoC#.csproj.CoreCompileInputs.cache
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\introducaoC#.dll
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\refint\introducaoC#.dll
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\introducaoC#.pdb
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\introducaoC#.genruntimeconfig.cache
+C:\Users\47014999869\Desktop\introducaoC#\obj\Debug\net9.0\ref\introducaoC#.dll
