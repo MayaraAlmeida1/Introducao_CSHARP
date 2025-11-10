@@ -1,0 +1,14 @@
+C:\Users\47014999869\Desktop\CSHARPthiago\bin\Debug\net9.0\CSHARPthiago.exe
+C:\Users\47014999869\Desktop\CSHARPthiago\bin\Debug\net9.0\CSHARPthiago.deps.json
+C:\Users\47014999869\Desktop\CSHARPthiago\bin\Debug\net9.0\CSHARPthiago.runtimeconfig.json
+C:\Users\47014999869\Desktop\CSHARPthiago\bin\Debug\net9.0\CSHARPthiago.dll
+C:\Users\47014999869\Desktop\CSHARPthiago\bin\Debug\net9.0\CSHARPthiago.pdb
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\CSHARPthiago.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\CSHARPthiago.AssemblyInfoInputs.cache
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\CSHARPthiago.AssemblyInfo.cs
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\CSHARPthiago.csproj.CoreCompileInputs.cache
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\CSHARPthiago.dll
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\refint\CSHARPthiago.dll
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\CSHARPthiago.pdb
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\CSHARPthiago.genruntimeconfig.cache
+C:\Users\47014999869\Desktop\CSHARPthiago\obj\Debug\net9.0\ref\CSHARPthiago.dll
